@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IQI",
+    "QEQ",
+    "IQI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "Q": "minecraft:quartz",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "chesspvp:chaos_die",
+    "count": 1
+  }
+}

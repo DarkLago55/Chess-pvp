@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "chesspvp",
+	"version": "${version}",
+	"name": "Chess PvP",
+	"description": "Every player is a chess piece with two abilities, weapon perks and passives. Reroll your piece with the craftable Chaos Die.",
+	"authors": [
+		"Chess PvP"
+	],
+	"license": "MIT",
+	"icon": "assets/chesspvp/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.chesspvp.ChessPvP"
+		],
+		"client": [
+			"com.chesspvp.client.ChessPvPClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

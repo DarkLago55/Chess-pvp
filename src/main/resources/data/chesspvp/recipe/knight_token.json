@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond",
+    "minecraft:leather",
+    "minecraft:leather",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "chesspvp:knight_token",
+    "count": 1
+  }
+}

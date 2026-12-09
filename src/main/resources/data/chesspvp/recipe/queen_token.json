@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:diamond",
+    "minecraft:diamond",
+    "minecraft:gold_block",
+    "minecraft:ender_pearl"
+  ],
+  "result": {
+    "id": "chesspvp:queen_token",
+    "count": 1
+  }
+}

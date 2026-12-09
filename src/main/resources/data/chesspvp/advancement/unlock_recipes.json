@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "always": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "chesspvp:chaos_die",
+      "chesspvp:pawn_token",
+      "chesspvp:knight_token",
+      "chesspvp:bishop_token",
+      "chesspvp:rook_token",
+      "chesspvp:queen_token",
+      "chesspvp:king_token"
+    ]
+  }
+}
